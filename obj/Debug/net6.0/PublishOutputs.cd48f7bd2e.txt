@@ -1,0 +1,7 @@
+C:\Projetos\PROJETOS_VSCODE\DamasOnline\obj\Debug\net6.0\PubTmp\Out\DamasOnline.exe
+C:\Projetos\PROJETOS_VSCODE\DamasOnline\obj\Debug\net6.0\PubTmp\Out\appsettings.Development.json
+C:\Projetos\PROJETOS_VSCODE\DamasOnline\obj\Debug\net6.0\PubTmp\Out\appsettings.json
+C:\Projetos\PROJETOS_VSCODE\DamasOnline\obj\Debug\net6.0\PubTmp\Out\DamasOnline.dll
+C:\Projetos\PROJETOS_VSCODE\DamasOnline\obj\Debug\net6.0\PubTmp\Out\DamasOnline.deps.json
+C:\Projetos\PROJETOS_VSCODE\DamasOnline\obj\Debug\net6.0\PubTmp\Out\DamasOnline.runtimeconfig.json
+C:\Projetos\PROJETOS_VSCODE\DamasOnline\obj\Debug\net6.0\PubTmp\Out\DamasOnline.pdb

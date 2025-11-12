@@ -1,0 +1,18 @@
+﻿<div class="board">
+    @for (int y = 0; y < 8; y++)
+    {
+        <div class="row">
+            @for (int x = 0; x < 8; x++)
+            {
+                <div class="cell @(GetCellColor(x, y))" @onclick="() => ClickCell(x, y)">
+                    @RenderPiece(x, y)
+                </div>
+            }
+        </div>
+    }
+</div>
+
+
+@code {
+
+}
